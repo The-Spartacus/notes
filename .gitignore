@@ -1,0 +1,34 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Rust/Tauri
+src-tauri/target/
+src-tauri/Cargo.lock
+src-tauri/gen/
+**/*.rs.bk
+
+# OS/IDEs
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.next/
+out/
+build/
+
+# Misc
+.env
+.env.*
+!.env.example
