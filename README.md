@@ -7,6 +7,7 @@ A professional, minimalist, and monochrome note-taking application built with **
 ## ✨ Features
 
 - **Minimalist Aesthetic**: A strictly monochrome design (Black, White, Grey) for a focused, distraction-free writing experience.
+- **Detailed Documentation**: Check out the [DOCUMENTATION.md](./DOCUMENTATION.md) for a deep dive into the code and architecture.
 - **Always Editable**: Selection of any note immediately opens it in the editor.
 - **Explicit Save**: Manual save functionality to ensure your thoughts are committed when you're ready.
 - **Clean Workspace**: The editor automatically clears after saving, leaving you with a blank slate for your next idea.
