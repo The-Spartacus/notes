@@ -1,16 +1,65 @@
-# React + Vite
+# Notes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional, minimalist, and monochrome note-taking application built with **Tauri**, **React**, and **Vite**.
 
-Currently, two official plugins are available:
+![Notes App](https://raw.githubusercontent.com/The-Spartacus/notes/master/src-tauri/icons/128x128.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **Minimalist Aesthetic**: A strictly monochrome design (Black, White, Grey) for a focused, distraction-free writing experience.
+- **Always Editable**: Selection of any note immediately opens it in the editor.
+- **Explicit Save**: Manual save functionality to ensure your thoughts are committed when you're ready.
+- **Clean Workspace**: The editor automatically clears after saving, leaving you with a blank slate for your next idea.
+- **Cross-Platform**: Powered by Tauri for a lightweight, high-performance desktop experience.
+- **Persistent Storage**: Your notes are saved locally as JSON files.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+### Prerequisites
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Node.js** (v18 or later)
+- **Rust** (installed via [rustup](https://rustup.rs/))
+- **System Dependencies** (for Linux):
+  - `libwebkit2gtk-4.1-dev`
+  - `build-essential`
+  - `curl`
+  - `wget`
+  - `file`
+  - `libssl-dev`
+  - `libgtk-3-dev`
+  - `libayatana-appindicator3-dev`
+  - `librsvg2-dev`
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/The-Spartacus/notes.git
+   cd notes
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run in development mode:
+   ```bash
+   npm run tauri dev
+   ```
+
+4. Build the production application:
+   ```bash
+   npm run tauri build
+   ```
+
+## 🛠️ Tech Stack
+
+- **Frontend**: React, Vite, Lucide React (Icons)
+- **Backend**: Rust, Tauri
+- **Styling**: Vanilla CSS (Custom Monochrome Theme)
+- **Packaging**: .deb, .rpm, .AppImage (Linux)
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
